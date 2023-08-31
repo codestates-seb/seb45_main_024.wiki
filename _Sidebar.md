@@ -1,7 +1,7 @@
 <h1><a href="https://github.com/codestates-seb/seb45_pre_019">Home</a></h1>
 <h1>📌 Ground Rule</h1>
 <ul>
-<li><a href="">깃 컨벤션</a></li>
+<li><a href="https://github.com/codestates-seb/seb45_main_024/wiki/%EA%B9%83%EC%BB%A8%EB%B2%A4%EC%85%98">깃 컨벤션</a></li>
 <li><a href="">FE 코딩 컨벤션</a></li>
 <li><a href="">BE 코딩 컨벤션</a></li>
 </ul>
